@@ -1,0 +1,30 @@
+{
+  "name": "siyuan-assetfeed",
+  "author": "AssetFeed",
+  "url": "https://github.com/assetfeed/siyuan-assetfeed",
+  "version": "1.0.0",
+  "minAppVersion": "3.8.5",
+  "backends": ["all"],
+  "frontends": ["all"],
+  "displayName": {
+    "default": "AssetFeed AI Text Check",
+    "zh-CN": "AssetFeed AI 文本检测"
+  },
+  "description": {
+    "default": "Checks the selected text or the current document for AI-written text with the AssetFeed AI detector.",
+    "zh-CN": "使用 AssetFeed AI 检测器检查所选文本或当前文档是否为 AI 撰写。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README_zh_CN.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "funding": {
+    "openCollective": "",
+    "patreon": "",
+    "github": "",
+    "custom": []
+  },
+  "keywords": ["AI detector", "AI text", "AssetFeed", "AI 检测", "AI 文本"]
+}
