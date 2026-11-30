@@ -11,8 +11,8 @@
     "zh-CN": "AssetFeed AI 文本检测"
   },
   "description": {
-    "default": "Checks the selected text or the current document for AI-written text with the AssetFeed AI detector.",
-    "zh-CN": "使用 AssetFeed AI 检测器检查所选文本或当前文档是否为 AI 撰写。"
+    "default": "Estimates how much of the selected text or the current document reads as AI-written, using the AssetFeed AI detector. English text only.",
+    "zh-CN": "使用 AssetFeed AI 检测器估算所选文本或当前文档中 AI 撰写内容的占比。仅支持英文文本。"
   },
   "readme": {
     "default": "README.md",
