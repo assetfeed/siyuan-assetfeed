@@ -2,7 +2,7 @@
   "name": "siyuan-assetfeed",
   "author": "AssetFeed",
   "url": "https://github.com/assetfeed/siyuan-assetfeed",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "3.8.5",
   "backends": ["all"],
   "frontends": ["all"],

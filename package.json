@@ -1,6 +1,6 @@
 {
   "name": "siyuan-assetfeed",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Checks a selection or a document for AI-written text with the AssetFeed AI Detector API (SiYuan plugin).",
   "scripts": {
     "build": "webpack --config webpack.config.js --mode production",
